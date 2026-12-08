@@ -594,7 +594,7 @@ class Text extends StatelessWidget {
 }
 
 const _policyAr = """سياسة الخصوصية لتطبيق ORX
-آخر تحديث: 16 أكتوبر 2026
+آخر تحديث: 30 أكتوبر 2026
 
 1) من نحن
 ORX تطبيق دردشة يعمل عبر البلوتوث والاتصال القريب، وعبر الإنترنت. توضح هذه السياسة المعلومات التي يتعامل معها التطبيق. للتواصل: $kContactEmail
@@ -628,7 +628,7 @@ ORX تطبيق دردشة يعمل عبر البلوتوث والاتصال ال
 لا توجد إعلانات، ولا أدوات تحليل أو تتبع، ولا نبيع بياناتك ولا نشاركها مع المعلنين.
 
 8) مزودو الخدمة
-تستضيف Supabase قاعدة البيانات والمصادقة (اسم المستخدم وكلمة السر) وتخزين الملفات، وتنطبق سياسة الخصوصية الخاصة بها على معالجتها.
+تستضيف Supabase قاعدة البيانات والمصادقة (اسم المستخدم وكلمة السر) وتخزين الملفات. وتستخدم خدمات Google لثلاثة أغراض: Firebase Cloud Messaging لإرسال الإشعارات، وGoogle Gemini لتشغيل مساعد ORX AI، وGoogle Fonts لتحميل الخطوط. تنطبق سياسات الخصوصية الخاصة بهذه الجهات على معالجتها.
 
 9) الاحتفاظ والحذف
 قد تبقى الرسائل والملفات المشفرة على الخادم إلى أن تُحذف، وقد نحذف القديم منها دوريا. يمكنك حذف حسابك وكل بياناتك المخزنة على الخادم (الملف العام والمنشورات والريلز والقصص والتعليقات والرسائل والملفات) في أي وقت من داخل التطبيق: القائمة الجانبية ثم إدارة الحساب ثم حذف الحساب. ويمكنك أيضا مراسلتنا على البريد أعلاه مع اسم المستخدم.
@@ -639,6 +639,32 @@ ORX تطبيق دردشة يعمل عبر البلوتوث والاتصال ال
 11) الأطفال
 التطبيق غير موجه للأطفال دون 13 عاما (أو الحد الأدنى للسن في بلدك).
 
+12) مساعد ORX AI
+• عند استخدام ORX AI تُرسل رسائلك إلى خادمنا ثم إلى مزوّد ذكاء اصطناعي خارجي (حاليا Google Gemini) لتوليد الرد. هذه الرسائل لا تُشفَّر من طرف إلى طرف ويعالجها المزوّد وفق سياسته، فلا تكتب فيها كلمات سر أو أسرارا أو بيانات حساسة.
+• نخزّن محادثاتك مع المساعد (رسائلك وردوده) في حسابك لتعود إليها. لا يستطيع مستخدم آخر قراءتها، ويمكنك حذف أي محادثة من داخل التطبيق.
+• نسجّل عدد طلباتك فقط لتطبيق حدود الاستخدام ومنع الإساءة.
+• قد يخطئ المساعد، فلا تعتمد عليه في أمور طبية أو قانونية أو مالية.
+
+13) المجتمعات
+• منشورات وتعليقات المجتمع العام ظاهرة لمستخدمي التطبيق. أما المجتمع الخاص فمحتواه للأعضاء المقبولين فقط، بينما يظهر اسمه ووصفه وصورته في البحث.
+• تظهر أسماء الأعضاء لأعضاء المجتمع. ويستطيع مالك المجتمع ومشرفوه حذف المحتوى وإزالة الأعضاء.
+• نستخدم الاهتمامات التي تختارها لاقتراح مجتمعات مناسبة لك.
+
+14) النسخة الاحتياطية للمحادثات
+نخزّن على الخادم نسخة من نصوص محادثاتك مشفّرة بمفتاح مشتق من هويتك، فلا نستطيع قراءتها. الغرض منها استرجاع المحادثات عند تغيير الجهاز. لا تشمل الصور والتسجيلات الصوتية، وتُحذف مع حذف حسابك.
+
+15) الإشعارات
+نخزّن رمز جهازك لإرسال الإشعارات عبر Firebase Cloud Messaging من Google. وتصلك إشعارات داخل التطبيق عند متابعة أحدهم لك أو إلغاء متابعته لك أو طلبه متابعتك.
+
+16) الزيارات والإحصائيات
+نحتسب زيارات الملف الشخصي (زيارة واحدة لكل زائر في اليوم). يرى صاحب الحساب الاحترافي الأعداد فقط دون هويات الزوار. ويظهر تخصص الحساب الاحترافي للمستخدمين الآخرين.
+
+17) إعادة النشر (Relay)
+عند عمل Relay لمنشور عام يظهر لمتابعيك باسم صاحبه الأصلي مع اسمك وتعليقك إن كتبت. لا يمكن إعادة نشر منشورات الحسابات الخاصة.
+
+18) الخطوط
+يحمّل التطبيق بعض الخطوط من خوادم Google Fonts عند أول استخدام، وقد يظهر عنوان الإنترنت (IP) لجوجل أثناء ذلك.
+
 12) التغييرات
 قد نحدّث هذه السياسة، وسيتغير تاريخ آخر تحديث أعلاه.
 
@@ -646,7 +672,7 @@ ORX تطبيق دردشة يعمل عبر البلوتوث والاتصال ال
 $kContactEmail""";
 
 const _policyEn = """ORX Privacy Policy
-Last updated: October 16, 2026
+Last updated: October 30, 2026
 
 1) Who we are
 ORX is a chat app that works over Bluetooth / nearby connections and over the internet. This policy explains what information the app handles. Contact: $kContactEmail
@@ -680,7 +706,7 @@ Chats, contacts, posts, stories, settings and your private keys are kept in the 
 No ads, no analytics or tracking tools, and we do not sell or share your data with advertisers.
 
 8) Service providers
-Supabase hosts the database, authentication (username and password) and file storage. Its own privacy policy applies to its processing.
+Supabase hosts the database, authentication (username and password) and file storage. We also use Google services for three purposes: Firebase Cloud Messaging for notifications, Google Gemini to power the ORX AI assistant, and Google Fonts to load fonts. Their own privacy policies apply to their processing.
 
 9) Retention and deletion
 Encrypted messages and files may stay on the server until they are deleted, and we may delete old ones periodically. You can delete your account and all your server-side data (public profile, posts, reels, stories, comments, messages and files) at any time from inside the app: side menu, then Account management, then Delete account. You can also email us at the address above with your username.
@@ -691,10 +717,36 @@ We use end-to-end encryption for internet messages. No system is perfectly secur
 11) Children
 The app is not directed at children under 13 (or the minimum age in your country).
 
-12) Changes
+12) ORX AI assistant
+• When you use ORX AI, your messages are sent to our server and then to an external AI provider (currently Google Gemini) to generate a reply. These messages are not end-to-end encrypted and are processed by the provider under its own policy, so do not type passwords, secrets or sensitive data.
+• We store your conversations with the assistant (your messages and its replies) in your account so you can return to them. Other users cannot read them, and you can delete any conversation in the app.
+• We only log how many requests you make, to enforce usage limits and prevent abuse.
+• The assistant can be wrong; do not rely on it for medical, legal or financial matters.
+
+13) Communities
+• Posts and comments in public communities are visible to app users. A private community's content is for approved members only, while its name, description and picture appear in search.
+• Member names are visible to the community's members. Community owners and moderators can delete content and remove members.
+• We use the interests you pick to suggest communities for you.
+
+14) Chat backup
+We store on the server a copy of your chat text encrypted with a key derived from your identity, so we cannot read it. Its purpose is to restore your chats when you change devices. It does not include images or voice recordings, and it is deleted when you delete your account.
+
+15) Notifications
+We store your device token to send notifications through Google's Firebase Cloud Messaging. You also receive in-app notifications when someone follows you, unfollows you or requests to follow you.
+
+16) Visits and statistics
+We count profile visits (one visit per visitor per day). The owner of a professional account sees counts only, not who visited. A professional account's category is visible to other users.
+
+17) Relay (reposts)
+When you Relay a public post, it appears to your followers under its original author's name, together with your name and your comment if you wrote one. Posts of private accounts cannot be relayed.
+
+18) Fonts
+The app loads some fonts from Google Fonts servers on first use, which may expose your IP address to Google.
+
+19) Changes
 We may update this policy; the date above will change.
 
-13) Contact
+20) Contact
 $kContactEmail""";
 
 class PolicyPage extends StatelessWidget {
